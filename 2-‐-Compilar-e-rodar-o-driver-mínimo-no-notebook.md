@@ -16,7 +16,7 @@ Com o ESP32 conectado ao notebook via cabo USB, execute o seguinte comando para 
 
 A saída será semelhante a:
 
-`Bus 001 Device 003: ID 10c4:ea60 Silicon Labs CP210x UART Bridge`
+`Bus 001 Device 003: ID 10c4:ea60 Silicon Labs CP210x UART Bridge`  # Alterar para o do arduino ou esp
 
 Com base nisso, identificamos os seguintes valores:
 
