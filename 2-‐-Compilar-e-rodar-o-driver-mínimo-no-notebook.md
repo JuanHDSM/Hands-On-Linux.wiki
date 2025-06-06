@@ -1,25 +1,28 @@
+### 1. Descarregar o driver padrão do sistema
+Para evitar conflitos com o driver customizado do ESP32, primeiro removemos o driver padrão (geralmente cp210x) do sistema. Execute os comandos abaixo:
 
-
-Primeiramente foi Descarregado o driver padrão do ESP32 (CP2102) para garantir que o driver padrão (geralmente cp210x) não interfira com nosso driver customizado, utilizamos os seguintes comandos:
-
-`# Verificar se o driver padrão está carregado
+`
+# Verificar se o driver cp210x está carregado
 lsmod | grep cp210x
 
-# Descarregar o driver padrão do sistema
-sudo rmmod cp210x`
+# Descarregar o driver padrão
+sudo rmmod cp210x
+`
 
-Identificando os IDs do dispositivo SmartLamp (Vendor ID e Product ID)
-Com o ESP32 conectado ao notebook via cabo USB, usamos o seguinte comando:
-
-Com o ESP32 conectado ao notebook via cabo USB, usamos o seguinte comando:
+### 2. Identificar os IDs do dispositivo (Vendor ID e Product ID)
+Com o ESP32 conectado ao notebook via cabo USB, execute o seguinte comando para identificar o dispositivo:
 
 `lsusb`
 
-A saída foi algo como:
+A saída será semelhante a:
 
-Bus 001 Device 003: ID 10c4:ea60 Silicon Labs CP210x UART Bridge #Trocar pelo do arduino ou esp32
+`Bus 001 Device 003: ID 10c4:ea60 Silicon Labs CP210x UART Bridge`
 
-Dessa forma, identificamos:
+Com base nisso, identificamos os seguintes valores:
 
-Vendor ID: 0x10c4
-Product ID: 0xea60
+* Vendor ID: 0x10c4
+* Product ID: 0xea60
+
+Esses valores serão utilizados na configuração do driver customizado para garantir que ele reconheça corretamente o dispositivo ESP32.
+
+![image](https://github.com/user-attachments/assets/ccab37ff-d7a3-437d-a328-86f76664005a)
