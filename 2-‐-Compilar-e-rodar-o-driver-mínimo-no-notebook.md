@@ -1,6 +1,7 @@
-## 1. Descarregar o driver padrão do sistema
-Para evitar conflitos com o driver customizado do ESP32, primeiro removemos o driver padrão (geralmente cp210x) do sistema. Execute os comandos abaixo:
+## 1. Descarregar o driver padrão do sistema de reconhecimento de dispositivos embarcados.
+Para evitar conflitos com o driver customizado do ESP32, é necessário remover o driver padrão cp210x do sistema. Esse driver é responsável por permitir que dispositivos embarcados, como o ESP32, se comuniquem com o computador via USB. A remoção do cp210x garante que não haja interferência com o driver customizado.
 
+Execute os seguintes comandos para realizar a remoção:
 
 ### Verificar se o driver cp210x está carregado
 `lsmod | grep cp210x`
