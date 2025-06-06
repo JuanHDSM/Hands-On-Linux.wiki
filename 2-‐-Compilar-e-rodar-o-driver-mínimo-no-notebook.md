@@ -1,15 +1,14 @@
-### 1. Descarregar o driver padrão do sistema
+## 1. Descarregar o driver padrão do sistema
 Para evitar conflitos com o driver customizado do ESP32, primeiro removemos o driver padrão (geralmente cp210x) do sistema. Execute os comandos abaixo:
 
-`
-# Verificar se o driver cp210x está carregado
-lsmod | grep cp210x
 
-# Descarregar o driver padrão
-sudo rmmod cp210x
-`
+### Verificar se o driver cp210x está carregado
+`lsmod | grep cp210x`
 
-### 2. Identificar os IDs do dispositivo (Vendor ID e Product ID)
+### Descarregar o driver padrão
+`sudo rmmod cp210x`
+
+## 2. Identificar os IDs do dispositivo (Vendor ID e Product ID)
 Com o ESP32 conectado ao notebook via cabo USB, execute o seguinte comando para identificar o dispositivo:
 
 `lsusb`
