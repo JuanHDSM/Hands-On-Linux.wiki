@@ -29,7 +29,6 @@ Outra perna → 3V3
 Entre GPIO 34 e GND: resistor de 10kΩ (pull-down)
 
 
-> 📸 [Inserir aqui fotos da montagem física do circuito e prints do monitor serial respondendo aos comandos]
 ![WhatsApp Image 2025-06-06 at 20 28 02](https://github.com/user-attachments/assets/2f49865b-ea01-4e8e-a67d-fb0c9a3c96c7)
 ![Screenshot_20250606_203406](https://github.com/user-attachments/assets/b9440e1a-c99b-4a41-92e5-a52186b11ad4)
 
