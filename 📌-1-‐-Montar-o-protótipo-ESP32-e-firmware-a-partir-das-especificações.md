@@ -51,7 +51,7 @@ Respostas no monitor serial:
 
 RES SET_LED 1
 RES GET_LED 191
-RES GET_LDR 24
+RES GET_LDR 21
 
 
 ---
