@@ -26,3 +26,10 @@ Com base nisso, identificamos os seguintes valores:
 Esses valores serão utilizados na configuração do driver customizado para garantir que ele reconheça corretamente o dispositivo ESP32.
 
 ![image](https://github.com/user-attachments/assets/ccab37ff-d7a3-437d-a328-86f76664005a)
+
+## Dificuldades enfrentadas
+Ao tentar fazer o make, deu erro.
+Verificamos por meio de "lsmod | grep cp" que o drive para aquele dispositivo já estava carregado (cp210x), então removemos o drive carregado por meio do comando "sudo rmmod cp210x". Porém foi necessario desplugar o usb antes do comando.|
+E removeu o usbserial "sudo rmmod usbserial".
+E verificamos se o drive foi removido com o comando "lsmod | grep cp".
+
